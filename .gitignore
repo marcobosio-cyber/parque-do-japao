@@ -1,0 +1,27 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Python (scripts auxiliares)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Segredos
+.env
+.env.*
+*.pem
+*.key
+tokens/
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
